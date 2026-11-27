@@ -10,6 +10,12 @@ Python · FastAPI · PostgreSQL / pgvector · Vue 3 · TypeScript · OCR · RAG
 
 Это публичная портфолио-витрина одной из реализаций семейства Автодор. Она описывает инженерную работу и структуру проекта; исходный код реализации хранится в приватном репозитории. Детали рабочего контура не разглашаются.
 
+## Engineering snapshot
+
+Engineering prototype for traceable document review. It separates evidence matching, rule-based status decisions and semantic review. The public example illustrates the sequence with synthetic inputs.
+
+[Applied AI engineering portfolio](https://github.com/xn0n/python-toolbox/blob/main/PORTFOLIO.md)
+
 ## Задача проекта
 
 Проверка документа по нормативным источникам требует не только поиска похожего текста. Нужно связывать вывод с источником, различать наличие доказательства и оценку модели, сохранять согласованный результат для интерфейса и отчёта.
